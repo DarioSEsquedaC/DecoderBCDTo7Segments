@@ -21,6 +21,6 @@ The operation of the BCD-to-7-segment decoder can be tested by applying the 16 p
 
 ## External hardware
 
-One 4 channels dipswitch
-One Common cathode 7 segment display
+One 4 channels dipswitch.
+One Common cathode 7 segment display.
 
